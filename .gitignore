@@ -1,0 +1,34 @@
+# Frontend & Backend dependencies
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+
+# Build folders
+**/build/
+**/dist/
+
+# Coverage
+**/coverage/
+
+# Environment files
+**/.env
+**/.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
